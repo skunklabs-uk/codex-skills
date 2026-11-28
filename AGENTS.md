@@ -6,10 +6,7 @@ This repository stores personal and project-specific Codex skills.
 
 ## Agent OS e lifecycle delle skill
 
-- Prima di analizzare, pianificare, modificare o creare issue o pull request, si DEVE leggere integralmente la versione corrente di [RFC-0001 – Principi fondanti della Software Factory](https://github.com/skunklabs-uk/agent-os/blob/main/rfcs/RFC-0001-principles.md).
-- Se la fonte non è accessibile, il lavoro DEVE fermarsi.
-- Le regole locali possono restringere la RFC, ma non indebolirla; conflitti o deroghe richiedono l'autorizzazione esplicita dell'utente o di una fonte attiva approvata di autorità superiore.
-- Il contenuto della RFC non DEVE essere duplicato in questo repository.
+- La [RFC-0001](https://github.com/skunklabs-uk/agent-os/blob/main/rfcs/RFC-0001-principles.md) governa il lavoro; consultare le fonti pertinenti senza duplicarle.
 - `global/` e `projects/` sono le sorgenti autorevoli delle skill mantenute localmente; `config/global-skill-upstreams.tsv` è la sorgente autorevole per le skill globali consumate direttamente dai repository upstream originali.
 - Una skill dichiarata in `config/global-skill-upstreams.tsv` NON DEVE essere copiata o vendorizzata in `global/` o `projects/`: l'installer deve usare il repository upstream e il commit approvati dal manifest.
 
@@ -25,28 +22,11 @@ This repository stores personal and project-specific Codex skills.
 
 Per la documentazione funzionale o tecnica, consulta la guida condivisa in [AGENTS.global.md](AGENTS.global.md#functional-and-technical-documentation).
 
-## Arresto e prosecuzione
+## Governo e chiusura
 
-Fermarsi solo quando il lavoro richiede una decisione non documentata, supera lo scope approvato, viola una fonte `Active`, comporta conseguenze rilevanti non valutate oppure richiede una verifica obbligatoria che resta ineseguibile dopo ragionevoli tentativi.
+Perseguire il risultato autorizzato, scegliendo mezzi e verifiche proporzionati. Limitare un blocco all'azione interessata e proseguire il lavoro indipendente. Conservare autorizzazioni, sicurezza, integrità dei dati, licenze e vincoli economici.
 
-Prima di fermarsi, indicare la condizione applicabile, il fatto osservato e la decisione o informazione necessaria.
-
-Una condizione di stop si applica al solo perimetro che la richiede. Il blocco di un task, una fase o un'operazione non blocca automaticamente l'intera missione: il lavoro già autorizzato e determinato che non dipende da quella condizione deve proseguire.
-
-Quando la fonte attiva o il task corrente identifica già il lavoro successivo necessario nella stessa missione, proseguire senza chiedere una conferma meccanica, salvo che si applichi una condizione di stop reale.
-
-Non fermarsi per passaggi già approvati, errori locali correggibili, verifiche risolvibili entro lo scope, stato documentale correggibile in modo univoco o fallback già autorizzati.
-
-## Governo, review e template
-
-- Le istruzioni di questo file sono vincolanti; ogni deroga richiede autorizzazione esplicita.
-- Ogni review deve indicare la revisione esaminata; se modifiche successive cambiano materialmente la superficie valutata, ripetere review e verifiche pertinenti.
-- Ogni testo rivolto a persone deve passare una revisione tecnica e `humanize-writing` quando disponibile, nel rispetto delle regole linguistiche del repository.
-- Il template Agent OS è uno scheletro, non una fonte autorevole: non copiarlo né introdurre percorsi, documenti o regole senza un requisito concreto.
-
-### Closeout terminale RFC-0001
-
-Per il closeout applicare le sezioni 2, 6 e 7 della [RFC-0001 corrente](https://github.com/skunklabs-uk/agent-os/blob/main/rfcs/RFC-0001-principles.md).
+Usare le fonti già presenti, aggiornare quelle rese inesatte e indicare risultato, verifiche e limiti. La review è proporzionata al rischio e alle regole effettivamente applicabili; il template Agent OS non sostituisce le fonti locali.
 
 ## Commit Rules
 

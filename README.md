@@ -8,93 +8,19 @@ Catalogo di skill per Codex e OMP: originali pubblici fissati a commit; contenut
 
 `config/global-skill-upstreams.tsv` governa gli originali diretti; `global/` e `projects/` contengono le skill mantenute qui. Il contenuto upstream resta nel repository originale: non copiarlo o modificarlo nella cache. Nessuna skill dichiarata nel manifest deve avere una copia omonima locale, globale o di progetto. Un derivato intenzionale richiede identità, scopo e motivazione propri.
 
-Questo README è il catalogo, non un secondo framework. [`ask-skills`](global/ask-skills/SKILL.md) seleziona proattivamente le capability pertinenti per attività non banali, senza diventare un gate per ogni task; le sue istruzioni e quelle del progetto governano l'esecuzione. `AGENTS.md` e la RFC-0001 attiva restano vincolanti. `AGENTS.global.md` è una fonte di istruzioni, non una skill: non sostituisce automaticamente le istruzioni specifiche di un progetto.
+Questo README è il catalogo, non un secondo framework. [`ask-skills`](global/ask-skills/SKILL.md) aiuta a selezionare capability quando utile e contiene l'unica integrazione locale per `chief-of-staff`. I metodi delle skill sono strumenti facoltativi e adattabili, non nuovi obiettivi o gate. Le istruzioni attive del progetto e la RFC-0001 applicabile governano il lavoro; `AGENTS.global.md` non sostituisce automaticamente le istruzioni specifiche.
 
 I documenti Archived sono evidenze storiche. L'[audit del 2026-09-08](docs/reviews/2026-09-08-skill-origin-audit.md) registra motivazioni e verifiche della razionalizzazione; non impone nuovi passaggi operativi. Il vecchio diagramma e il workflow ChatGPT a gate fissi non sono più il percorso corrente.
 
 ### Discovery delle skill
 
-`ask-skills` confronta tre livelli: **runtime** (skill effettivamente disponibili), **manifest approvato** (skill installabili ai pin correnti) e **upstream originale** (candidate non ancora approvate). Per nuove soluzioni o capability mancanti controlla anche i percorsi `SKILL.md` upstream: la presenza in un repository, anche a un pin già approvato, non equivale a presenza nel manifest. Le skill con invocazione manuale sono suggeribili ma non eseguibili implicitamente. Senza accesso al runtime o agli upstream, dichiarare la verifica mancante.
-
-La discovery è proporzionata: niente cataloghi caricati per correzioni banali o una skill già scelta. Non installare, aggiornare pin o introdurre framework senza autorizzazione. Verificare Codex e OMP separatamente: l'abilitazione dei metadati non prova il comportamento del modello o l'installazione personale.
+`ask-skills` distingue skill disponibili nel runtime, approvate nel manifest e candidate upstream. Consulta cataloghi o upstream soltanto per una scelta non ovvia o un gap concreto; non installare né aggiornare pin senza autorizzazione. Le skill manuali restano suggeribili ma richiedono invocazione esplicita. Disponibilità, contesto caricato e strumenti connessi vanno accertati nel runtime interessato, senza trasformare la discovery in un gate.
 
 ## Come iniziare e proseguire
 
-| Situazione | Ingresso e risultato |
-|---|---|
-| Baseline esistente incerta o documentazione in drift | `reality-check`: confronta intenzione approvata, documentazione, codice/configurazione ed evidenze runtime disponibili. Non legittima un bug aggiornando la specifica. |
-| Modifica circoscritta a un flusso esistente | `brainstorming` upstream: per una richiesta chiara esecuzione diretta; per una piccola modifica descrizione in chat; design su file quando il lavoro è un progetto. |
-| Decisioni architetturali nuove | `brainstorming`: design scritto approvato, poi `writing-plans`. Gli esperimenti di fattibilità restano throwaway e non diventano codice di prodotto implicitamente. |
-| Conversazione già risolta da pubblicare nel tracker | `to-spec`; non riscrivere una specifica già adeguata. `writing-plans` solo quando il lavoro richiede un piano implementativo. |
-| Piano approvato da eseguire | `subagent-driven-development` quando runtime e task permettono la delega; `executing-plans` in assenza di subagenti. Le verifiche e la review sono quelle del percorso scelto. |
-| Bug | `systematic-debugging`; `diagnosing-bugs` è un'alternativa Matt, non una seconda diagnosi obbligatoria. |
-| Operazione live o contenuto specifico | La skill del progetto e il runbook pertinente; un esecutore di piani software non sostituisce autorizzazioni, rollout o prove di restore. |
+Scegli le tecniche che servono al risultato, riusando requisiti, decisioni e prove già adeguati. Per esempio, `reality-check` aiuta a riconciliare una baseline incerta, `brainstorming` a chiarire una decisione e `systematic-debugging` a diagnosticare un difetto. Piani, TDD, delega e review sono strumenti da proporzionare al lavoro, anche combinando cataloghi diversi; non occorre seguire un'intera sequenza upstream.
 
-`reality-check` rimane locale perché leggere una fonte Active non dimostra che descriva lo stato reale. Distingue drift documentale, difetti rispetto ai requisiti, disallineamento di deploy e semplici verifiche mancanti. Esegue scritture solo nel perimetro autorizzato; non apre automaticamente interviste, report, issue o ADR.
-
-Non caricare tutto il catalogo per un task. Usa `grill-with-docs` solo quando è richiesta l'intervista documentale: la sua policy upstream vieta l'invocazione implicita. Il `grilling` corrente di Matt raggruppa per round le domande indipendenti; non conserva il vecchio contatore locale.
-
-## Percorsi upstream: dall'idea al rilascio
-
-I due schemi sono promemoria delle skill ai pin del manifest, non un nuovo workflow locale. Ogni percorso contiene soltanto skill del proprio repository. Le frecce continue mostrano la progressione; quelle tratteggiate indicano supporto quando pertinente. Ripartire dagli artefatti già validi, rispettando le approvazioni e i prerequisiti richiesti dalla skill scelta. Per selezionare tra i cataloghi usare `ask-skills`; i router originali sono `using-agent-skills` e `ask-matt`.
-
-### Addy Osmani
-
-Fonte: [using-agent-skills e sequenza lifecycle](https://github.com/addyosmani/agent-skills/blob/1401c8b8030e023baeebb31781a6653fe8e93026/skills/using-agent-skills/SKILL.md). `spec-driven-development` richiede approvazione della specifica prima del piano e dell'implementazione. TDD e osservabilità accompagnano gli incrementi: non sono verifiche rinviate alla fine.
-
-```mermaid
-flowchart TD
-    A["interview-me: chiarire il bisogno"] --> B["idea-refine: definire direzione e scope"]
-    B --> C["spec-driven-development: specifica approvata"]
-    C --> D["planning-and-task-breakdown: piano e task"]
-    D --> E["incremental-implementation + test-driven-development"]
-    E --> F["code-review-and-quality"]
-    F --> G["code-simplification"]
-    G --> H["git-workflow-and-versioning"]
-    H --> I["documentation-and-adrs"]
-    I --> J["shipping-and-launch: rilascio e verifica in prod"]
-    F -- "Correzioni necessarie" --> E
-    C -.-> K["constraint-driven-development"]
-    E -.-> L["context-engineering + source-driven-development"]
-    E -.-> M["frontend-ui-engineering + api-and-interface-design"]
-    E -.-> N["observability-and-instrumentation"]
-    E -.-> O["browser-testing-with-devtools"]
-    F -.-> P["security-and-hardening + performance-optimization"]
-    H -.-> Q["ci-cd-and-automation"]
-```
-
-`doubt-driven-development` supporta la verifica critica delle decisioni non banali; `debugging-and-error-recovery` interviene sui difetti e riporta al relativo incremento. `deprecation-and-migration` serve quando il rilascio sostituisce sistemi, API o dati esistenti. Git, documentazione e osservabilità si aggiornano anche durante lo sviluppo: la posizione nel diagramma indica il loro contributo alla chiusura.
-
-Nel diagramma `test-driven-development` è l'originale **Osmani**, installabile con la chiave `osmani-test-driven-development`. I comandi upstream `/spec`, `/plan`, `/build`, `/test`, `/review` e `/ship` sono ingressi dei relativi adapter: questa distribuzione installa le skill, non quei comandi.
-
-### Matt Pocock
-
-Fonti: [ask-matt](https://github.com/mattpocock/skills/blob/24fe0ef7737efae15c87225755e9f6f5965e4888/skills/engineering/ask-matt/SKILL.md) e [implement-spec](https://github.com/mattpocock/skills/blob/24fe0ef7737efae15c87225755e9f6f5965e4888/skills/engineering/implement-spec/SKILL.md). `to-spec` sintetizza una conversazione già risolta; non conduce una nuova intervista. `to-tickets` crea un grafo di incrementi con dipendenze, che `implement-spec` esegue su un branch d'integrazione con TDD e review.
-
-```mermaid
-flowchart TD
-    A["grill-me: chiarire idea e decisioni"] --> B["to-spec: sintetizzare la specifica"]
-    B --> C["to-tickets: incrementi e dipendenze"]
-    C --> D["implement-spec: eseguire il grafo dei ticket con tdd"]
-    D --> E["code-review: standard del repo e specifica"]
-    E -- "Correzioni necessarie" --> D
-    E --> F["pr: scrivere la descrizione della PR"]
-    F --> G["retro: retrospettiva della sessione"]
-    A -.-> H["research: fonti primarie"]
-    H -.-> A
-    A -.-> I["prototype: esperimento usa e getta"]
-    I -.-> A
-    A -.-> J["grill-with-docs + domain-modeling + codebase-design"]
-    J -.-> B
-    B -.-> K["wayfinder: mappa di decisioni per lavoro molto grande"]
-    K -.-> C
-    D -.-> L["diagnosing-bugs"]
-    L -.-> D
-```
-
-`implement` è l'ingresso alternativo per una specifica o un insieme di ticket già disponibili. `handoff` trasferisce il contesto tra sessioni. I flussi tracker richiedono la configurazione prevista da `setup-matt-pocock-skills`; `implement-spec` e `code-review` richiedono i subagenti del loro contratto upstream. Non presentarli come eseguiti se il runtime non li offre.
-
-Pocock non contiene una skill dedicata al merge o al deploy in produzione. `code-review` controlla le modifiche; `pr` prepara il testo della PR. L'agente esegue il merge autorizzato dopo aver verificato review, conflitti e CI sull'ultima revisione; il deploy segue pipeline e runbook del progetto. Queste operazioni non sono nuove skill Pocock né integrazioni con un altro catalogo. `retro` riguarda la sessione e non certifica il rilascio.
+Le descrizioni e i riferimenti degli originali sono nel [manifest](config/global-skill-upstreams.tsv) e nell'inventario sotto. Leggi il file pertinente per le tecniche dettagliate, rispettando invocazione manuale, capacità reali del runtime e confini del progetto. Mantieni invariati gli originali nella cache; adattare il metodo non equivale a dichiarare eseguiti passaggi omessi.
 
 ## Uso circoscritto di GitNexus
 
@@ -105,7 +31,7 @@ La [politica in RFC-0001](https://github.com/skunklabs-uk/agent-os/blob/main/rfc
 3. Da **Codex o OMP con shell disponibile**, usare le query CLI native, senza server MCP: `gitnexus query "<domanda>" --repo <repository>`, `gitnexus context <simbolo> --repo <repository>` o `gitnexus impact <simbolo> --repo <repository>`. Disambiguare simboli omonimi con i flag supportati dalla versione presente. L'assenza di una relazione nel grafo non prova l'assenza nel codice.
 4. Se si usa invece **MCP**, verificare discovery e configurazione nativa del runtime corrente. OMP dispone di [configurazione MCP propria](https://github.com/can1357/oh-my-pi/blob/main/docs/mcp-config.md); non copiarla in Codex. Esporre il server soltanto alla sessione del task, preservare lo stato iniziale e chiudere il processo o ripristinare l'override al termine. Se il runtime non consente questa separazione, usare la CLI disponibile o proseguire senza GitNexus; non introdurre wrapper.
 
-Usare gli output e le metriche native nel report già previsto dalla politica. Per dati temporanei, rimuovere soltanto quelli creati dal task; preservare indici e configurazioni preesistenti. La pubblicazione di questa procedura non verifica un'installazione personale, l'integrazione Codex o un beneficio economico netto.
+Riutilizzare output e metriche native quando utili alla decisione, senza un report aggiuntivo obbligatorio. Per dati temporanei, rimuovere soltanto quelli creati dal task; preservare indici e configurazioni preesistenti. La pubblicazione di questa procedura non verifica un'installazione personale, l'integrazione Codex o un beneficio economico netto.
 
 ## Collegamento seriale del workspace (storico)
 
@@ -130,7 +56,7 @@ La [PR #51](https://github.com/skunklabs-uk/codex-skills/pull/51), nell’ambito
 
 L'installer mantiene checkout completi, inclusi licenze, helper e riferimenti; per percorsi relativi complessi considera la directory fisica della skill. Non esegue gli script di setup dei framework né installa hook di un plugin nativo. Una skill a catalogo non prova che il runtime offra browser, subagenti, generazione immagini o un servizio esterno.
 
-Il TDD Matt usa il ciclo red/green e colloca il refactoring nella review `code-review`; Superpowers ha `test-driven-development`. Osmani è disponibile come `osmani-test-driven-development` nel manifest e nel comando di installazione, con il nome interno originale `test-driven-development` invariato. Il nome interno coincide con Superpowers: per disambiguare usare repository e percorso del manifest, senza affidarsi al solo nome mostrato dal runtime. Non applicare contemporaneamente più cicli al medesimo task. Non modificare gli originali per nascondere differenze metodologiche. Istruzioni, scope, autorizzazioni e limiti economici del progetto restano prioritari: esempi, rubriche o «rulings» upstream non autorizzano nuove decisioni di prodotto, costi o modifiche esterne.
+Osmani è disponibile come `osmani-test-driven-development` nel manifest e nel comando di installazione, con il nome interno originale `test-driven-development` invariato e coincidente con Superpowers. Disambigua con repository e percorso del manifest, non con il solo nome mostrato dal runtime. Le differenze metodologiche restano documentate negli originali: scegli e adatta le tecniche utili secondo le istruzioni attive del progetto.
 
 `resolving-merge-conflicts` è ritirata dalla v1.3.1 e inclusa nel pruning; i conflitti restano gestiti dall’agente. Le nuove skill usano `GLOSSARY.md` e `GLOSSARY-MAP.md`: nei repository che usano ancora `CONTEXT.md` o `CONTEXT-MAP.md`, verificare i contenuti e migrare i riferimenti prima di usare i flussi di dominio.
 
@@ -150,7 +76,7 @@ Il TDD Matt usa il ciclo red/green e colloca il refactoring nella review `code-r
 
 Le revisioni di `humanize-writing` e `playwright` risultano già correnti. Gli originali restano invariati. Caveman viene consumato soltanto come skill di stile: questa installazione non attiva proxy, compressione, hook o runtime del repository.
 
-Superpowers 7 introduce helper, workspace e ledger nei suoi percorsi di esecuzione. Il pin ne rende disponibile il contenuto, senza autorizzarne automaticamente ogni controllo: prima di usare un percorso che li richiede, applicare la prova di necessità e la proporzionalità della RFC-0001. Se il requisito non è soddisfatto, scegliere con `ask-skills` un altro percorso disponibile, ad esempio `implement` di Matt; non modificare l’originale o fingere di averne eseguito i gate. Lo stesso limite vale per prove di mutazione o nuovi gate richiesti da altri upstream.
+Superpowers 7 rende disponibili helper, workspace e ledger: il pin non ne rende obbligatorio l'uso. Come per gli altri metodi upstream, adottali solo quando servono al risultato autorizzato; usa un'alternativa più semplice quando sufficiente e dichiara con precisione le verifiche effettivamente svolte.
 
 La verifica di questa migrazione copre metadati, riferimenti, pin e installazione isolata; non è una valutazione comportamentale dei modelli né un’installazione personale. Le skill locali senza nuovo upstream restano invariate.
 
@@ -180,7 +106,7 @@ La verifica di questa migrazione copre metadati, riferimenti, pin e installazion
 | `brainstorming` | `obra/superpowers` — diretto | Chiarimento dell’intento e scelta della scala del lavoro. |
 | `browser-testing-with-devtools` | `addyosmani/agent-skills` — diretto | Verifica browser con DevTools disponibili. |
 | `caveman` | `JuliusBrussee/caveman` — diretto | Stile di risposta essenziale. |
-| `chief-of-staff` | `mattpocock/skills` — diretto | Beta manuale: coordina un obiettivo lungo con subagenti e wiki; richiede capacità runtime e approvazione esplicita. |
+| `chief-of-staff` | `mattpocock/skills` — diretto | Beta manuale: responsabilità sul risultato; integrazione locale in `ask-skills`. |
 | `claude-handoff` | `mattpocock/skills` — diretto | Beta: handoff a un agente in background; richiede Claude Code. |
 | `code-review` | `mattpocock/skills` — diretto | Review Matt su standard e specifica. |
 | `code-review-and-quality` | `addyosmani/agent-skills` — diretto | Review di correttezza, qualità, sicurezza e performance. |
@@ -490,21 +416,9 @@ LOG_LEVEL=debug npx --yes --package "renovate@${RENOVATE_VERSION}" -- renovate -
 
 Riferimenti: [regex manager](https://docs.renovatebot.com/modules/manager/regex/), [git-refs](https://docs.renovatebot.com/modules/datasource/git-refs/), [scheduling](https://docs.renovatebot.com/configuration-options/#schedule), [validatore](https://docs.renovatebot.com/config-validation/) e [dry-run locale](https://docs.renovatebot.com/modules/platform/local/).
 
-### Necessità e closeout RFC-0001
-
-| Elemento | Decisione ed evidenza |
-|---|---|
-| Requisito e failure mode | Aggiornamenti revisionabili e riproducibili, richiesti dall'utente. Alla baseline `e51bb77`, Renovate non leggeva il TSV e la CI ignorava `config/**`: un pin poteva restare fermo o cambiare senza questi controlli. |
-| Copertura e gap | Manifest e installer già impongono SHA precisi. Il validatore locale verifica il formato, non la disponibilità remota dei percorsi; il vecchio trigger non avviava le verifiche sulle PR dei pin. Il primo dry-run della PR #50 ha inoltre mostrato che una configurazione valida può non risolvere i digest: la CI tratta ora quella mancata risoluzione come errore, usando il meccanismo nativo Renovate. |
-| Alternative | `KEEP` di manifest, installer, Renovate e workflow esistenti. `REPLACE` dell'aggiornamento manuale dei pin con il manager nativo; `DELETE` dell'ipotesi di updater/runner custom. Nessun nuovo formato di lock o catalogo parallelo. |
-| Beneficio e prova | Estrazione completa del manifest in gruppi per upstream; PR senza automerge; configurazione validata da Renovate; rifiuto di percorsi assenti e famiglie su pin misti. I log della PR identificano la revisione effettivamente verificata. |
-| Costo e perimetro | Configurazione, README, un test del contratto e step nel workflow esistente. Le letture di rete si eseguono solo quando cambia il flusso upstream; nessuno script upstream, nuovo account, deploy o aggiornamento personale. |
-| Impatto cumulativo e lifecycle | Un solo canale per ciascuna skill, un gruppo per repository. Owner: maintainer di `codex-skills`. Reversibilità tramite revert della configurazione e ripristino dei pin; eliminare il regex manager quando un manager nativo supporta direttamente questo manifest. |
-| Closeout documentale | Questo README rimane la fonte operativa: aggiorna manutenzione, CI, adozione e rollback. L'audit precedente resta Archived e storico; nessun nuovo documento operativo o duplicazione della RFC. La PR distingue verifiche concluse da scansione periodica e installazioni non osservate. |
-
 ## Manutenzione e verifiche
 
-Le skill locali hanno frontmatter YAML con `name` e `description`; riferimenti e helper appartengono alla directory della skill. Per proporre un nuovo controllo locale servono il gap e la prova previsti dalla RFC, non un nuovo framework.
+Le skill locali hanno frontmatter YAML con `name` e `description`; riferimenti e helper appartengono alla directory della skill. Mantieni soltanto i controlli che coprono un rischio concreto senza duplicare strumenti o verifiche esistenti.
 
 ```bash
 bash scripts/sync-from-codex.sh
