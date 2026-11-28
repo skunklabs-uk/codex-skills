@@ -1,5 +1,5 @@
 interface:
   display_name: "Ask Skills"
-  short_description: "Individua proattivamente le skill pertinenti"
+  short_description: "Individua skill utili quando servono"
 policy:
   allow_implicit_invocation: true
