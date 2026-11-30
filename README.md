@@ -82,7 +82,7 @@ La verifica di questa migrazione copre metadati, riferimenti, pin e installazion
 
 ## Inventario corrente
 
-136 voci di catalogo: **87 originali globali diretti, 30 skill locali/derivate, 1 originale importato limitato a Baialupo, 18 skill del plugin nativo Data Analytics**. Le copie omonime nei progetti sono state ritirate; la presenza nel catalogo non equivale a installazione sulla macchina dell'utente.
+137 voci di catalogo: **87 originali globali diretti, 31 skill locali/derivate, 1 originale importato limitato a Baialupo, 18 skill del plugin nativo Data Analytics**. Le copie omonime nei progetti sono state ritirate; la presenza nel catalogo non equivale a installazione sulla macchina dell'utente.
 
 ### Globali
 
@@ -136,6 +136,7 @@ La verifica di questa migrazione copre metadati, riferimenti, pin e installazion
 | `loop-me` | `mattpocock/skills` — diretto | Beta: definizione iterativa di workflow nel workspace. |
 | `megacave` | `JuliusBrussee/caveman` — diretto | Modalità esplicita in cinese classico. |
 | `migrate-to-shoehorn` | `mattpocock/skills` — diretto | Utility: migrazione dei dati di test a shoehorn. |
+| `multica-coordinamento-operativo` | `locale` | Procedura per viste, assegnazioni e lifecycle Multica secondo il modello condiviso Software Factory. |
 | `performance-optimization` | `addyosmani/agent-skills` — diretto | Ottimizzazione guidata da misure. |
 | `planning-and-task-breakdown` | `addyosmani/agent-skills` — diretto | Scomposizione del lavoro. |
 | `playwright` | `openai/skills` — diretto | Browser reale tramite CLI. |
@@ -292,6 +293,8 @@ Per una selezione parziale indica tutti i nomi necessari: l'installer non risolv
 bash scripts/install-local.sh ui-depth-preview
 bash scripts/install-local.sh --replace grill-with-docs grilling domain-modeling
 ```
+
+Per distribuire la procedura Multica in una home persistente, anche su Coder, usa `bash scripts/install-local.sh multica-coordinamento-operativo` dal checkout persistente aggiornato. Il catalogo non sincronizza le skill create dentro un profilo OMP: prima dell'adozione confronta eventuali omonime, incluse quelle in `managed-skills`, senza modificare le copie personali. La sola installazione non dimostra la discovery nel runtime.
 
 La discovery globale condivisa usa `~/.agents/skills` (override `AGENTS_SKILLS_DIR`), supportata da Codex e OMP; gli originali rimangono in `$CODEX_HOME/upstream-skills/<nome>` (default `~/.codex`). L'installer collega le sorgenti e sposta in `$CODEX_HOME/skill-backups` solo i vecchi symlink Codex che puntano alla stessa sorgente, conservandoli quando altri link condivisi ne possono dipendere. Non tocca plugin, copie personali o link legacy diversi. Se il nome condiviso è già occupato, si ferma: confronta provenienza e contenuto prima di usare `--replace`, che sposta la voce esistente nel backup. Per ripristinare un link legacy, rimuovi prima il link condiviso gestito e rimetti il link dal backup nella posizione originaria. Non viene generato alcun wrapper upstream.
 
