@@ -18,6 +18,12 @@ Prefer elimination, reuse, native capabilities and established standards before 
 
 Use [`ask-skills`](https://github.com/skunklabs-uk/codex-skills/blob/main/global/ask-skills/SKILL.md) when selecting a useful capability is non-obvious. Skill methods are optional tools for the mission, not independent deliverables or automatic gates. Reuse valid decisions and artifacts, adapt or combine useful techniques, and omit ceremony that adds no value. Respect explicit manual invocation and actual runtime capabilities; installing or updating skills requires authorization.
 
+## Coordinamento Software Factory
+
+Per le missioni operative autorizzate della Software Factory Skunklabs, GitHub Issues resta la fonte autorevole di requisiti, missioni e decisioni; chief-of-staff coordina, pianifica, delega e supervisiona. Usa Multica come percorso preferenziale per affidare e seguire gli incarichi significativi e il loro lifecycle, collegandoli alla missione GitHub senza replicare il backlog. I subagenti interni non richiedono necessariamente card separate.
+
+Prima di affidare lavoro, verifica ownership e run già attivi: non avviare esecuzioni duplicate né interrompere missioni per migrarle. Rifletti stato e blocchi reali con le capacità native; quando accesso o runtime impediscono il percorso, rendi visibile l'eccezione e continua il lavoro indipendente autorizzato. Non modificare credenziali senza autorizzazione e non aggirare Cloudflare Access. Consulta `homelab/doc/current-state.md` e le fonti operative correnti collegate. La skill gestita locale `multica-coordinamento-operativo` è disponibile solo nel profilo in cui esiste: usala se disponibile; queste istruzioni sono sufficienti anche altrove.
+
 ## Evidence and closeout
 
 Use verification proportionate to the change and its risks, reusing adequate existing evidence. Distinguish observed results from inference and untested behavior; missing verification is not a demonstrated failure. Report material limits honestly.
