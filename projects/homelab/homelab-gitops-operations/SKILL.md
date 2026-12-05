@@ -7,7 +7,7 @@ description: "Usa per modificare manifest Homelab, riconciliare Application Argo
 
 Leggi `AGENTS.md`, i manifest e il runbook corrente del servizio. Prima di assumere lo stato operativo, confronta sorgente, documentazione e revisione live disponibile; usa `reality-check` per discrepanze o baseline incerta.
 
-Git governa i cambi durevoli sotto `gitops/`. Un'operazione manuale live è ammessa soltanto per diagnostica, drill o recovery autorizzati e richiede riconciliazione/cleanup; non nascondere drift cambiando soltanto il cluster.
+Git governa i cambi durevoli sotto `gitops/`. Diagnostica, drill, recovery e lifecycle temporaneo di manutenzione sono ammessi nel perimetro autorizzato e richiedono il ripristino delle sole modifiche temporanee possedute dall'operazione. La manutenzione segue la [policy applicativa](https://github.com/skunklabs-uk/homelab/blob/main/doc/application-criticality.md) e il runbook corrente; non richiede una PR per ogni cordon, migrazione o arresto già previsto. Non nascondere drift durevole cambiando soltanto il cluster.
 
 ## Esecuzione
 

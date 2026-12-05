@@ -20,7 +20,9 @@ Use [`ask-skills`](https://github.com/skunklabs-uk/codex-skills/blob/main/global
 
 ## Coordinamento Software Factory
 
-Per le missioni operative autorizzate della Software Factory Skunklabs, GitHub Issues resta la fonte autorevole di requisiti, missioni e decisioni. Usa Multica per operazioni e lifecycle nativi, collegando gli incarichi significativi alla missione GitHub senza replicare il backlog. Quando serve una Squad, il suo leader è un agente e coordina deleghe e feedback dei membri tramite il protocollo nativo; per un incarico con esecutore già chiaro è sufficiente l'assegnazione diretta. La skill chief-of-staff è disponibile on demand come supporto, non come secondo orchestratore. I subagenti interni non richiedono necessariamente card separate.
+Per il lavoro affidato agli agenti della Software Factory Skunklabs, GitHub Issues resta la fonte autorevole di requisiti, missioni e decisioni. Usa Multica per operazioni e lifecycle nativi di questi incarichi, collegando gli incarichi significativi alla missione GitHub senza replicare il backlog. Quando serve una Squad, il suo leader è un agente e coordina deleghe e feedback dei membri tramite il protocollo nativo; per un incarico con esecutore già chiaro è sufficiente l'assegnazione diretta. La skill chief-of-staff è disponibile on demand come supporto, non come secondo orchestratore. I subagenti interni non richiedono necessariamente card separate.
+
+Le automazioni operative deterministiche seguono scheduler e procedure del progetto: non richiedono agenti AI, Multica, card, sessioni o dispatch per ogni esecuzione. Per la manutenzione Homelab, disponibilità e tolleranze sono definite nella [policy applicativa](https://github.com/skunklabs-uk/homelab/blob/main/doc/application-criticality.md); l'implementazione appartiene al relativo runbook e al codice. Il coordinamento degli agenti non aggiunge prerequisiti al runtime di quelle automazioni.
 
 Prima di affidare lavoro, verifica ownership e run già attivi: non avviare esecuzioni duplicate né interrompere missioni per migrarle. Rifletti stato e blocchi reali con le capacità native; quando accesso o runtime impediscono il percorso, rendi visibile l'eccezione e continua il lavoro indipendente autorizzato. Non modificare credenziali senza autorizzazione e non aggirare Cloudflare Access. Consulta `homelab/doc/current-state.md` e le fonti operative correnti collegate. La procedura [`multica-coordinamento-operativo`](https://github.com/skunklabs-uk/codex-skills/blob/main/global/multica-coordinamento-operativo/SKILL.md) è nel catalogo condiviso: usala se disponibile nel runtime; queste istruzioni sono sufficienti anche senza la skill.
 
@@ -33,3 +35,7 @@ Keep the project's affected authoritative documentation current and retire super
 For specialist repository analysis, follow the [RFC-0001 policy](https://github.com/skunklabs-uk/agent-os/blob/main/rfcs/RFC-0001-principles.md#strumenti-specialistici-di-analisi-dei-repository); the [GitNexus procedure](https://github.com/skunklabs-uk/codex-skills/blob/main/README.md#uso-circoscritto-di-gitnexus) supplies technical usage only.
 
 Project instructions and the user's authorized mission govern skill adaptation; a stricter method is not automatically a higher-authority rule.
+
+## Functional and technical documentation
+
+Applicare le indicazioni su evidenze e chiusura sopra. Mantenere distinti requisiti, implementazione e distribuzione osservata; rimandare alla fonte proprietaria senza duplicare le regole operative.
