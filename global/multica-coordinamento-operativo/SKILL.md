@@ -1,11 +1,11 @@
 ---
 name: multica-coordinamento-operativo
-description: "Usa per affidare e seguire missioni o incarichi della Software Factory Skunklabs tramite Multica e GitHub."
+description: "Usa per affidare e seguire incarichi degli agenti della Software Factory Skunklabs nel percorso Multica e GitHub. Non governa le esecuzioni delle automazioni operative deterministiche."
 ---
 
 # Coordinamento operativo Multica
 
-Il modello di coordinamento, le fonti autorevoli e i vincoli di accesso e anti-duplicazione sono in [AGENTS.global.md — Coordinamento Software Factory](https://github.com/skunklabs-uk/codex-skills/blob/main/AGENTS.global.md#coordinamento-software-factory). Questa procedura lo applica alle viste e al lifecycle di Multica; non introduce un altro backlog o un orchestratore.
+Il modello di coordinamento, il perimetro, le fonti autorevoli e i vincoli di accesso e anti-duplicazione sono in [AGENTS.global.md — Coordinamento Software Factory](https://github.com/skunklabs-uk/codex-skills/blob/main/AGENTS.global.md#coordinamento-software-factory). Applicare questa procedura agli incarichi affidati agli agenti tramite Multica. Le esecuzioni schedulate di manutenzione restano nel lifecycle deterministico del progetto; non creare run o card per renderle eseguibili.
 
 1. Consulta `homelab/doc/current-state.md` e le fonti operative correnti collegate per individuare workspace e runtime pertinenti. Verifica la missione autorizzata e il suo owner; una issue aperta da sola non dimostra che il lavoro sia attivo.
 2. Accedi con i meccanismi autenticati esistenti, nel rispetto dei vincoli della fonte condivisa. Nel workspace usa **All issues** e verifica filtri, stati, assegnatari, card e run esistenti prima di aggiungere un incarico.

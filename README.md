@@ -10,7 +10,7 @@ Catalogo di skill per Codex e OMP: originali pubblici fissati a commit; contenut
 
 Questo README è il catalogo, non un secondo framework. [`ask-skills`](global/ask-skills/SKILL.md) aiuta a selezionare capability quando utile e contiene l'unica integrazione locale per `chief-of-staff`. I metodi delle skill sono strumenti facoltativi e adattabili, non nuovi obiettivi o gate. Le istruzioni attive del progetto e la RFC-0001 applicabile governano il lavoro; `AGENTS.global.md` non sostituisce automaticamente le istruzioni specifiche.
 
-I documenti Archived sono evidenze storiche. L'[audit del 2026-09-08](docs/reviews/2026-09-08-skill-origin-audit.md) registra motivazioni e verifiche della razionalizzazione; non impone nuovi passaggi operativi. Il vecchio diagramma e il workflow ChatGPT a gate fissi non sono più il percorso corrente.
+I documenti Archived sono evidenze storiche. L'[audit del 2026-09-08](docs/reviews/2026-09-08-skill-origin-audit.md) registra motivazioni e verifiche della razionalizzazione; non impone nuovi passaggi operativi. Il vecchio diagramma e il pacchetto `workflow-guardrails` a gate fissi sono ritirati: template e contratto rimandano alle fonti attive; `setup-workflow-guardrails.sh` termina senza installare file né avviare Codex. Le copie già distribuite non vengono aggiornate automaticamente.
 
 ### Discovery delle skill
 
@@ -50,7 +50,7 @@ La [PR #51](https://github.com/skunklabs-uk/codex-skills/pull/51), nell’ambito
 | Famiglia | Distribuzione e vincoli |
 |---|---|
 | Superpowers | Le 15 skill del pacchetto sono fissate allo stesso commit. I piani possono scegliere esecuzione con o senza subagenti; non applicare il ciclo multiagente a ogni piccola modifica. Gli helper e i prompt restano nell'originale. |
-| Matt Pocock | Tutte le 39 skill presenti in `mattpocock/skills` al commit approvato `5863806dd4e15c63174bee4e7515a4256792ecfa` (incluse le beta manuali `chief-of-staff` e `software-factory`): 27 nelle aree engineering/productivity, 8 beta `in-progress` e 4 utility `misc`. `to-spec`, `to-tickets`, `triage` e review richiedono il contesto tracker previsto dall'upstream: configurarlo solo quando quel flusso serve. Non imporre setup o nuove label a ogni repository. |
+| Matt Pocock | Le skill di `mattpocock/skills` approvate nel [manifest corrente](config/global-skill-upstreams.tsv), incluse le beta manuali `chief-of-staff` e `software-factory`. Usare quel manifest per revisioni e percorsi, senza ricavare il pin dai resoconti storici. `to-spec`, `to-tickets`, `triage` e review richiedono il contesto tracker previsto dall'upstream: configurarlo solo quando quel flusso serve. Non imporre setup o nuove label a ogni repository. |
 | Addy Osmani | Tutte le 25 skill upstream, inclusa `using-agent-skills`. `ask-skills` resta il selettore generale: il router Osmani si usa quando viene scelto quel percorso. I comandi lifecycle e gli hook del plugin non vengono installati. Il checkout completo conserva anche i riferimenti condivisi a livello di repository. |
 | Altri upstream | Playwright, humanize-writing, frontend-design, caveman, ponytail e unslop rimangono pacchetti originali secondo i pin del manifest. |
 
@@ -136,7 +136,7 @@ La verifica di questa migrazione copre metadati, riferimenti, pin e installazion
 | `loop-me` | `mattpocock/skills` — diretto | Beta: definizione iterativa di workflow nel workspace. |
 | `megacave` | `JuliusBrussee/caveman` — diretto | Modalità esplicita in cinese classico. |
 | `migrate-to-shoehorn` | `mattpocock/skills` — diretto | Utility: migrazione dei dati di test a shoehorn. |
-| `multica-coordinamento-operativo` | `locale` | Procedura per viste, assegnazioni e lifecycle Multica secondo il modello condiviso Software Factory. |
+| `multica-coordinamento-operativo` | `locale` | Procedura per gli incarichi affidati agli agenti tramite Multica; non governa il runtime delle automazioni operative deterministiche. |
 | `performance-optimization` | `addyosmani/agent-skills` — diretto | Ottimizzazione guidata da misure. |
 | `planning-and-task-breakdown` | `addyosmani/agent-skills` — diretto | Scomposizione del lavoro. |
 | `playwright` | `openai/skills` — diretto | Browser reale tramite CLI. |
