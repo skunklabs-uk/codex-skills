@@ -14,8 +14,6 @@ Resolve uncertainty from relevant current evidence where practical. When a reaso
 
 Prefer elimination, reuse, native capabilities and established standards before minimal custom work. Fix root causes, keep changes contained, and justify added complexity by a concrete benefit that outweighs its maintenance cost. A blocked mechanism is not necessarily a blocked mission: use an adequate existing or occasional manual operation instead of building infrastructure around it.
 
-Per implementazioni e review nei progetti governati da RFC-0001, applicare la [checklist della RFC](https://github.com/skunklabs-uk/agent-os/blob/main/rfcs/RFC-0001-principles.md#checklist-per-implementazioni-e-controlli) al comportamento interessato, conservando motivazioni ed evidenze utili nel lavoro ordinario.
-
 ## Skills
 
 Use [`ask-skills`](https://github.com/skunklabs-uk/codex-skills/blob/main/global/ask-skills/SKILL.md) when selecting a useful capability is non-obvious. Skill methods are optional tools for the mission, not independent deliverables or automatic gates. Reuse valid decisions and artifacts, adapt or combine useful techniques, and omit ceremony that adds no value. Respect explicit manual invocation and actual runtime capabilities; installing or updating skills requires authorization.
