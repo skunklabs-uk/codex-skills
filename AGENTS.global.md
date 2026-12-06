@@ -28,6 +28,8 @@ Usa prioritariamente la CLI ufficiale corrente di Multica per affidare, avviare,
 
 Prima di affidare lavoro, verifica ownership e run già attivi: non avviare esecuzioni duplicate né interrompere missioni per migrarle. Rifletti stato e blocchi reali con le capacità native; rendi visibili eccezioni e limiti e continua il lavoro indipendente autorizzato. Consulta `homelab/doc/current-state.md` e le fonti operative correnti collegate. La procedura [`multica-coordinamento-operativo`](https://github.com/skunklabs-uk/codex-skills/blob/main/global/multica-coordinamento-operativo/SKILL.md) è nel catalogo condiviso: usala se disponibile nel runtime; queste istruzioni sono sufficienti anche senza la skill.
 
+Se il ritorno nativo non raggiunge il responsabile, responsabile e titolare concordano prima dell'attesa un unico segnale sulla card Multica esistente che raggiunga il responsabile e rimandi alla prova su GitHub.
+
 ## Evidence and closeout
 
 Use verification proportionate to the change and its risks, reusing adequate existing evidence. Distinguish observed results from inference and untested behavior; missing verification is not a demonstrated failure. Report material limits honestly.
