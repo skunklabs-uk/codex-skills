@@ -30,6 +30,9 @@ Prima di affidare lavoro, verifica ownership e run già attivi: non avviare esec
 
 Se il ritorno nativo non raggiunge il responsabile, responsabile e titolare concordano prima dell'attesa un unico segnale sulla card Multica esistente che raggiunga il responsabile e rimandi alla prova su GitHub.
 
+
+Il responsabile operativo, al completamento o al blocco di un incarico, prosegue il lavoro residuo della missione autorizzata oppure seleziona la successiva missione eseguibile dalle issue autorevoli, rispettando priorità, autorizzazioni, dipendenze e capacità disponibili. La fine di un run non equivale al completamento della missione: mantieni recuperabili nella fonte autorevole lo stato reale, la prossima azione e gli eventuali impedimenti. Non duplicare il backlog o i run, non attivare iniziative non autorizzate e non attendere il Product Owner quando puoi proseguire autonomamente. Se nessuna missione autorizzata è eseguibile, rendi esplicito il motivo.
+
 ## Evidence and closeout
 
 Use verification proportionate to the change and its risks, reusing adequate existing evidence. Distinguish observed results from inference and untested behavior; missing verification is not a demonstrated failure. Report material limits honestly.
