@@ -37,11 +37,11 @@ Riutilizzare output e metriche native quando utili alla decisione, senza un repo
 
 Il collegamento ChatGPT → Codex, inclusi consumer, publisher e percorso
 `publish_paths`/RETURN, è stato ritirato. Il
-[runbook Archived](https://github.com/skunklabs-uk/developer-workspace/blob/main/docs/WORKSPACE-HANDOFF.md)
-conserva protocollo e prove storiche; non è una procedura operativa.
-Per le modalità correnti consulta il
-[README Developer Workspace](https://github.com/skunklabs-uk/developer-workspace#agenti-nativi-e-ripresa-delle-sessioni)
-e il [README Homelab](https://github.com/skunklabs-uk/homelab/blob/main/gitops/apps/developer-workspace/README.md).
+[closeout Homelab #1505](https://github.com/skunklabs-uk/homelab/issues/1505)
+conserva decisione ed evidenze, non è una procedura da rieseguire.
+Per gli incarichi agli agenti consulta la
+[roadmap Active della Software Factory](https://github.com/skunklabs-uk/agent-os/blob/main/ROADMAP.md)
+e le istruzioni del progetto proprietario.
 
 La [PR #51](https://github.com/skunklabs-uk/codex-skills/pull/51), nell’ambito di [Homelab #1265](https://github.com/skunklabs-uk/homelab/issues/1265), ha collaudato il percorso con una modifica limitata a questo README: richiesta reale, probe e modello conclusi con exit 0, pubblicazione parent `c66043619df1b18251222a148d24835803d7d6a1` e [RETURN del coordinatore](https://github.com/skunklabs-uk/codex-skills/pull/51#issuecomment-5678806191). La [CI di quella pubblicazione](https://github.com/skunklabs-uk/codex-skills/actions/runs/34958819431) è passata. Il prompt temporaneo è stato ritirato nel closeout; questa prova non attesta installazioni personali o aggiornamenti del catalogo.
 
