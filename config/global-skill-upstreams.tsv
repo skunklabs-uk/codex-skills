@@ -23,7 +23,7 @@ domain-modeling	https://github.com/mattpocock/skills.git	255351f0a1d3a3a1b6fcf87
 doubt-driven-development	https://github.com/addyosmani/agent-skills.git	57d90c8b288b6d87787e6451f24af6e095ef4488	skills/doubt-driven-development
 executing-plans	https://github.com/obra/superpowers.git	22f0b463e7a5e579904dd6211a520321035526f7	skills/executing-plans
 finishing-a-development-branch	https://github.com/obra/superpowers.git	22f0b463e7a5e579904dd6211a520321035526f7	skills/finishing-a-development-branch
-frontend-design	https://github.com/anthropics/skills.git	e4bb5d960d87126ff3b3a8af1a104b7db67560ba	skills/frontend-design
+frontend-design	https://github.com/anthropics/skills.git	c82f95bc9d46711013adb11f692bcd915f559ce0	skills/frontend-design
 frontend-ui-engineering	https://github.com/addyosmani/agent-skills.git	57d90c8b288b6d87787e6451f24af6e095ef4488	skills/frontend-ui-engineering
 git-guardrails-claude-code	https://github.com/mattpocock/skills.git	255351f0a1d3a3a1b6fcf87200c1110f5e8c5777	skills/misc/git-guardrails-claude-code
 git-workflow-and-versioning	https://github.com/addyosmani/agent-skills.git	57d90c8b288b6d87787e6451f24af6e095ef4488	skills/git-workflow-and-versioning
