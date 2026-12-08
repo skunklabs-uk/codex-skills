@@ -4,7 +4,7 @@ These instructions are intended to be shared across projects by linking this fil
 
 They apply to every task, regardless of language, framework, repository, domain, or activated skill.
 
-Per gli incarichi principali e delegati, applicare i [criteri di scelta del modello di Agent OS](https://github.com/skunklabs-uk/agent-os/blob/main/PROMPT-HANDOFF.md), anche in OMP.
+Per gli incarichi principali e delegati, consulta [Prompt, handoff e scelta del modello](https://github.com/skunklabs-uk/agent-os/blob/main/PROMPT-HANDOFF.md) per definire o riprendere il mandato e scegliere il modello anche in OMP.
 
 ## Mission and judgment
 
