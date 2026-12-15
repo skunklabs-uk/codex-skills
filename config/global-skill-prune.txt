@@ -5,6 +5,7 @@ agent-loop
 code-debt-review-loop
 gemini-presentation-handoff
 grill-with-docs.backup-20260624T132204
+multica-coordinamento-operativo
 n8n-code-javascript
 n8n-expression-syntax
 n8n-node-configuration
