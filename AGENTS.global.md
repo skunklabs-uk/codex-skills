@@ -14,6 +14,14 @@ Resolve uncertainty from relevant current evidence where practical. When a reaso
 
 Prefer elimination, reuse, native capabilities and established standards before minimal custom work. Fix root causes, keep changes contained, and justify added complexity by a concrete benefit that outweighs its maintenance cost. A blocked mechanism is not necessarily a blocked mission: use an adequate existing or occasional manual operation instead of building infrastructure around it.
 
+## Uso del contesto in OMP e Codex
+
+Leggi la RFC-0001 quando applicabile e le skill pertinenti. Nella stessa sessione riusa il testo già disponibile e valido. Se la fonte può essere cambiata, controlla prima la revisione quando è economico farlo. Rileggi quanto serve se cambia, se la validità è incerta o se dopo una compattazione manca il testo necessario.
+
+Limita l’output alla domanda corrente con i filtri nativi disponibili. Cerca prima le righe pertinenti nei file grandi. Per le issue GitHub seleziona i campi utili e, dopo la prima lettura, verifica anche le modifiche al corpo e ai commenti precedenti oltre ai nuovi interventi. Con `gh`, `kubectl` e MCP richiedi campi o intervalli mirati. Con Context7 formula una domanda specifica sulla versione in uso.
+
+Conserva esito, errori e avvisi rilevanti dei comandi. Se filtri, paginazione o troncamenti possono nascondere prove decisive, amplia la lettura prima di concludere.
+
 ## Skills
 
 Use [`ask-skills`](https://github.com/skunklabs-uk/codex-skills/blob/main/global/ask-skills/SKILL.md) when selecting a useful capability is non-obvious. Skill methods are optional tools for the mission, not independent deliverables or automatic gates. Reuse valid decisions and artifacts, adapt or combine useful techniques, and omit ceremony that adds no value. Respect explicit manual invocation and actual runtime capabilities; installing or updating skills requires authorization.
