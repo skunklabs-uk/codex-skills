@@ -22,6 +22,12 @@ Scegli le tecniche che servono al risultato, riusando requisiti, decisioni e pro
 
 Le descrizioni e i riferimenti degli originali sono nel [manifest](config/global-skill-upstreams.tsv) e nell'inventario sotto. Leggi il file pertinente per le tecniche dettagliate, rispettando invocazione manuale, capacità reali del runtime e confini del progetto. Mantieni invariati gli originali nella cache; adattare il metodo non equivale a dichiarare eseguiti passaggi omessi.
 
+## Uso on-demand di last30days
+
+La [#143](https://github.com/skunklabs-uk/codex-skills/issues/143) approva l’originale upstream per discovery e technology scouting, non per automazioni. Installa con `bash scripts/install-local.sh last30days` e riapri le sessioni: Python 3.12+ e accesso alle fonti vanno verificati, eseguendo il preflight upstream prima della ricerca. Usa la [configurazione dell’originale](https://github.com/mvanhorn/last30days-skill/blob/v5.1.0/CONFIGURATION.md), senza setup o hook impliciti. Per Codex e OMP verifica discovery, sorgente risolta al pin e un’invocazione rappresentativa in una nuova sessione; la sola installazione non attesta il funzionamento.
+
+L’upstream consente l’invocazione implicita nei metadati Codex e non marca la skill come manuale nel frontmatter: il vincolo on-demand è una regola operativa in [AGENTS.global.md](AGENTS.global.md#skills), non un blocco tecnico del runtime. Nei contesti che non caricano la regola, non installare la skill senza stabilire il medesimo vincolo. Non alterare i metadati dell’originale.
+
 ## Uso circoscritto di GitNexus
 
 La [politica in RFC-0001](https://github.com/skunklabs-uk/agent-os/blob/main/rfcs/RFC-0001-principles.md#strumenti-specialistici-di-analisi-dei-repository) governa attivazione, limiti e review. Questa procedura riguarda l'esecuzione tecnica; non aggiunge GitNexus al catalogo né autorizza installazioni o modifiche alle configurazioni globali.
@@ -52,7 +58,7 @@ La [PR #51](https://github.com/skunklabs-uk/codex-skills/pull/51), nell’ambito
 | Superpowers | Le 15 skill del pacchetto sono fissate allo stesso commit. I piani possono scegliere esecuzione con o senza subagenti; non applicare il ciclo multiagente a ogni piccola modifica. Gli helper e i prompt restano nell'originale. |
 | Matt Pocock | Le skill di `mattpocock/skills` approvate nel [manifest corrente](config/global-skill-upstreams.tsv), incluse le beta manuali `chief-of-staff` e `software-factory`. Usare quel manifest per revisioni e percorsi, senza ricavare il pin dai resoconti storici. `to-spec`, `to-tickets`, `triage` e review richiedono il contesto tracker previsto dall'upstream: configurarlo solo quando quel flusso serve. Non imporre setup o nuove label a ogni repository. |
 | Addy Osmani | Tutte le 25 skill upstream, inclusa `using-agent-skills`. `ask-skills` resta il selettore generale: il router Osmani si usa quando viene scelto quel percorso. I comandi lifecycle e gli hook del plugin non vengono installati. Il checkout completo conserva anche i riferimenti condivisi a livello di repository. |
-| Altri upstream | Playwright, humanize-writing, frontend-design, caveman, ponytail e unslop rimangono pacchetti originali secondo i pin del manifest. |
+| Altri upstream | Playwright, humanize-writing, frontend-design, caveman, ponytail, unslop e last30days rimangono pacchetti originali secondo i pin del manifest. |
 
 L'installer mantiene checkout completi, inclusi licenze, helper e riferimenti; per percorsi relativi complessi considera la directory fisica della skill. Non esegue gli script di setup dei framework né installa hook di un plugin nativo. Una skill a catalogo non prova che il runtime offra browser, subagenti, generazione immagini o un servizio esterno.
 
@@ -82,7 +88,7 @@ La verifica di questa migrazione copre metadati, riferimenti, pin e installazion
 
 ## Inventario corrente
 
-136 voci di catalogo: **87 originali globali diretti, 30 skill locali/derivate, 1 originale importato limitato a Baialupo, 18 skill del plugin nativo Data Analytics**. Le copie omonime nei progetti sono state ritirate; la presenza nel catalogo non equivale a installazione sulla macchina dell'utente.
+137 voci di catalogo: **88 originali globali diretti, 30 skill locali/derivate, 1 originale importato limitato a Baialupo, 18 skill del plugin nativo Data Analytics**. Le copie omonime nei progetti sono state ritirate; la presenza nel catalogo non equivale a installazione sulla macchina dell'utente.
 
 ### Globali
 
@@ -133,6 +139,7 @@ La verifica di questa migrazione copre metadati, riferimenti, pin e installazion
 | `implement-spec` | `mattpocock/skills` — diretto | Implementazione di una specifica con task graph e worktree paralleli. |
 | `improve-codebase-architecture` | `mattpocock/skills` — diretto | Analisi degli attriti architetturali. |
 | `interview-me` | `addyosmani/agent-skills` — diretto | Chiarimento dell’intento. |
+| `last30days` | `mvanhorn/last30days-skill` — diretto | Discovery di informazioni recenti, solo su invocazione esplicita secondo [AGENTS.global.md](AGENTS.global.md#skills); complementare alla ricerca nativa. |
 | `loop-me` | `mattpocock/skills` — diretto | Beta: definizione iterativa di workflow nel workspace. |
 | `megacave` | `JuliusBrussee/caveman` — diretto | Modalità esplicita in cinese classico. |
 | `migrate-to-shoehorn` | `mattpocock/skills` — diretto | Utility: migrazione dei dati di test a shoehorn. |
@@ -369,7 +376,7 @@ Gli aggiornamenti seguono il percorso **upstream → PR Renovate → SHA approva
 
 Renovate effettua già il monitoraggio settimanale dei commit upstream: non va aggiunto un secondo scheduler. La revisione delle PR di pin deve includere **anche l'inventario dei percorsi `SKILL.md`** nuovi, rinominati o rimossi rispetto al manifest; Renovate da solo non propone l'aggiunta delle nuove righe. Le skill scoperte sono candidate da valutare separatamente e non vanno installate automaticamente. Se il manifest è incompleto rispetto al pin già approvato, la verifica è necessaria anche senza un aggiornamento del commit.
 
-`renovate.json` configura il regex manager nativo con datasource `git-refs`: estrae lo SHA completo (`currentDigest`) e usa `currentValueTemplate: "main"` come riferimento da osservare. Il branch `main` è stato verificato nei nove upstream presenti; il manifest e l'installer continuano a usare soltanto SHA immutabili. Il validatore richiede un riferimento esplicito: `HEAD` sarebbe cercato come nome di branch o tag, non come branch predefinito. Prima di introdurre un upstream che usa un altro ramo, o in caso di rinomina di `main`, aggiornare il manager per quel repository in una PR revisionata. Non cambiare automaticamente canale e non alterare il formato del manifest per aggirare questa verifica.
+`renovate.json` configura il regex manager nativo con datasource `git-refs`: estrae lo SHA completo (`currentDigest`) e usa `currentValueTemplate: "main"` come riferimento da osservare. Il branch `main` è stato verificato nei dieci upstream presenti; il manifest e l'installer continuano a usare soltanto SHA immutabili. Il validatore richiede un riferimento esplicito: `HEAD` sarebbe cercato come nome di branch o tag, non come branch predefinito. Prima di introdurre un upstream che usa un altro ramo, o in caso di rinomina di `main`, aggiornare il manager per quel repository in una PR revisionata. Non cambiare automaticamente canale e non alterare il formato del manifest per aggirare questa verifica.
 
 La finestra per creare e aggiornare le PR è **lunedì dalle 00:00 alle 06:00, Europe/Rome**; `updateNotScheduled: false` evita aggiornamenti ordinari dei branch fuori finestra. È una finestra del bot Renovate già collegato, non un nuovo cron: il bot deve comunque eseguire una scansione nella finestra. Il [Dependency Dashboard #24](https://github.com/skunklabs-uk/codex-skills/issues/24) mostra dipendenze rilevate, proposte ed eventuali errori; non modificarne manualmente le sezioni generate.
 
