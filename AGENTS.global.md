@@ -38,7 +38,13 @@ Usa soltanto identità e permessi autorizzati. Non copiare credenziali tra ambie
 
 Le automazioni deterministiche seguono scheduler e procedure del progetto. Non richiedono agenti AI, sessioni o dispatch per ogni esecuzione. Per la manutenzione Homelab, disponibilità e tolleranze sono definite nella [policy applicativa](https://github.com/skunklabs-uk/homelab/blob/main/doc/application-criticality.md); l'implementazione appartiene al relativo runbook e al codice.
 
-Il responsabile operativo, al completamento o al blocco di un incarico, prosegue il lavoro residuo della missione autorizzata oppure seleziona la successiva missione eseguibile dalle issue autorevoli, rispettando priorità, autorizzazioni, dipendenze e capacità disponibili. La fine di un run non equivale al completamento della missione: mantieni recuperabili nella fonte autorevole lo stato reale, la prossima azione e gli eventuali impedimenti. Non duplicare il backlog o i run, non attivare iniziative non autorizzate e non attendere il Product Owner quando puoi proseguire autonomamente. Se nessuna missione autorizzata è eseguibile, rendi esplicito il motivo.
+Come responsabile operativo rispondi del risultato della missione. La fine di un incarico, di una fase o di un Run non è di per sé un motivo per fermarti. Prosegui autonomamente finché puoi ottenere risultati utili entro il mandato.
+
+Un impedimento sospende solo ciò che ne dipende. Prima di fermarti, considera le alternative proporzionate, i risultati da integrare e le attività indipendenti. Porta avanti la preparazione già autorizzata senza attendere il consenso necessario soltanto per l’esecuzione successiva.
+
+Quando non resta lavoro eseguibile nella missione, scegli dalle issue autorevoli la successiva missione già autorizzata di tua competenza e prosegui secondo priorità, dipendenze e capacità disponibili. Non duplicare il backlog o i Run, non ampliare il mandato e non creare attività per mantenerti occupato.
+
+Se non puoi proseguire autonomamente, indica il risultato raggiunto, cosa resta bloccato e la minima decisione, informazione o condizione necessaria per riprendere. Non chiedere conferme meccaniche.
 
 ## Evidence and closeout
 
