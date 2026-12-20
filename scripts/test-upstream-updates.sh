@@ -14,7 +14,7 @@ const rows = text.split(/\r?\n/).filter(line => line && !line.startsWith('#'));
 const manager = config.customManagers?.find(m => m.datasourceTemplate === 'git-refs');
 assert.ok(manager, 'The upstream manifest must be discovered by Renovate');
 assert.equal(manager.customType, 'regex');
-// The validator requires a ref; all nine selected upstreams use the verified main branch.
+// The validator requires a ref; all selected upstreams use the verified main branch.
 assert.equal(manager.currentValueTemplate, 'main');
 assert.equal(manager.matchStrings.length, 1);
 const filePattern = manager.managerFilePatterns[0];

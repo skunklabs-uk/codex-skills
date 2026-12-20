@@ -26,6 +26,8 @@ Conserva esito, errori e avvisi rilevanti dei comandi. Se filtri, paginazione o 
 
 Use [`ask-skills`](https://github.com/skunklabs-uk/codex-skills/blob/main/global/ask-skills/SKILL.md) when selecting a useful capability is non-obvious. Skill methods are optional tools for the mission, not independent deliverables or automatic gates. Reuse valid decisions and artifacts, adapt or combine useful techniques, and omit ceremony that adds no value. Respect explicit manual invocation and actual runtime capabilities; installing or updating skills requires authorization.
 
+**last30days:** usarla solo su invocazione esplicita dell’utente o di un mandato approvato; non avviarla implicitamente per una normale ricerca, né nei bot o nelle automazioni esistenti. Usa fonti pubbliche, preflight e configurazione minima isolata; non leggere cookie o sessioni personali, non usare credenziali API ereditate o servizi a pagamento senza autorizzazione. Verifica le evidenze rilevanti nelle fonti primarie e dichiara la copertura parziale. La presenza nel catalogo o i metadati permissivi upstream non autorizzano l’avvio.
+
 ## Coordinamento Software Factory
 
 GitHub Issues è la fonte autorevole per missioni, requisiti, decisioni e responsabilità. Prima di assumere un incarico o affidarlo ad altri, verifica titolare, sessioni, Run, worker, terminali, worktree e PR pertinenti. Raccordati con il responsabile attivo. Un timeout non prova che il lavoro sia terminato: non duplicare incarichi e non interrompere attività per trasferirle.

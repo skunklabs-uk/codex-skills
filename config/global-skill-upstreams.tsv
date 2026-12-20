@@ -38,6 +38,7 @@ implement-spec	https://github.com/mattpocock/skills.git	dc4eb4d7e5e8c7a6720fb10d
 improve-codebase-architecture	https://github.com/mattpocock/skills.git	dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf	skills/engineering/improve-codebase-architecture
 incremental-implementation	https://github.com/addyosmani/agent-skills.git	57d90c8b288b6d87787e6451f24af6e095ef4488	skills/incremental-implementation
 interview-me	https://github.com/addyosmani/agent-skills.git	57d90c8b288b6d87787e6451f24af6e095ef4488	skills/interview-me
+last30days	https://github.com/mvanhorn/last30days-skill.git	c947908e14d51f2c1b6232281ca857d97718cb2d	skills/last30days
 loop-me	https://github.com/mattpocock/skills.git	dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf	skills/in-progress/loop-me
 megacave	https://github.com/JuliusBrussee/caveman.git	c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97	skills/megacave
 migrate-to-shoehorn	https://github.com/mattpocock/skills.git	dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf	skills/misc/migrate-to-shoehorn
