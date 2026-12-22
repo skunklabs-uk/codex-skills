@@ -88,7 +88,7 @@ La verifica di questa migrazione copre metadati, riferimenti, pin e installazion
 
 ## Inventario corrente
 
-137 voci di catalogo: **88 originali globali diretti, 30 skill locali/derivate, 1 originale importato limitato a Baialupo, 18 skill del plugin nativo Data Analytics**. Le copie omonime nei progetti sono state ritirate; la presenza nel catalogo non equivale a installazione sulla macchina dell'utente.
+139 voci di catalogo: **88 originali globali diretti, 32 skill locali/derivate, 1 originale importato limitato a Baialupo, 18 skill del plugin nativo Data Analytics**. Le copie omonime nei progetti sono state ritirate; la presenza nel catalogo non equivale a installazione sulla macchina dell'utente.
 
 ### Globali
 
@@ -118,6 +118,7 @@ La verifica di questa migrazione copre metadati, riferimenti, pin e installazion
 | `code-review-and-quality` | `addyosmani/agent-skills` — diretto | Review di correttezza, qualità, sicurezza e performance. |
 | `code-simplification` | `addyosmani/agent-skills` — diretto | Semplificazione senza variazione del comportamento. |
 | `codebase-design` | `mattpocock/skills` — diretto | Vocabolario di moduli, interfacce e testabilità. |
+| [`commercial-writing`](global/commercial-writing/SKILL.md) | `locale` | Offerte, gare e sintesi per decisori: cosa riceve il cliente, a quali condizioni e con quali benefici verificabili. |
 | `deprecation-and-migration` | `addyosmani/agent-skills` — diretto | Ritiro e migrazione di comportamenti esistenti. |
 | `diagnosing-bugs` | `mattpocock/skills` — diretto | Diagnosi Matt con loop riproducibile. |
 | `diagnosing-superpowers` | `obra/superpowers` — diretto | Diagnosi dei problemi nel processo Superpowers. |
@@ -165,6 +166,7 @@ La verifica di questa migrazione copre metadati, riferimenti, pin e installazion
 | `systematic-debugging` | `obra/superpowers` — diretto | Diagnosi prima del fix. |
 | `tdd` | `mattpocock/skills` — diretto | Testing comportamentale Matt. |
 | `teach` | `mattpocock/skills` — diretto | Percorso didattico persistente. |
+| [`technical-writing`](global/technical-writing/SKILL.md) | `locale` | Analisi, requisiti e specifiche funzionali: cosa deve accadere in un caso concreto e come verificarlo. |
 | `test-driven-development` | `obra/superpowers` — diretto | Ciclo TDD Superpowers. |
 | `to-questionnaire` | `mattpocock/skills` — diretto | Questionario da far compilare a un’altra persona. |
 | `to-spec` | `mattpocock/skills` — diretto | Sintesi della conversazione nel tracker. |
