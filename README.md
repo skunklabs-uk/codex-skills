@@ -22,6 +22,22 @@ Scegli le tecniche che servono al risultato, riusando requisiti, decisioni e pro
 
 Le descrizioni e i riferimenti degli originali sono nel [manifest](config/global-skill-upstreams.tsv) e nell'inventario sotto. Leggi il file pertinente per le tecniche dettagliate, rispettando invocazione manuale, capacità reali del runtime e confini del progetto. Mantieni invariati gli originali nella cache; adattare il metodo non equivale a dichiarare eseguiti passaggi omessi.
 
+### Valutare quali documenti servono allo sviluppo
+
+Quando si imposta o si rivede un lavoro di sviluppo, valuta quali documenti servono a chi deve decidere, realizzare, collaudare o gestire il risultato. Per ogni esigenza concreta, chiediti chi userà il contenuto, per quale attività e se una fonte esistente basta. Preferisci aggiornare quella fonte o aggiungere una sezione. Crea un documento separato se cambiano destinatari, modalità di approvazione o ciclo di aggiornamento, oppure se tenerlo separato facilita concretamente l’uso. Se non serve, omettilo: non occorrono checklist, registri o motivazioni per ogni documento scartato.
+
+| Artefatto possibile | Quando è utile |
+|---|---|
+| Analisi e specifica funzionale | Per concordare con il cliente il problema e il perimetro, poi descrivere comportamenti verificabili. Usa [`technical-writing`](global/technical-writing/SKILL.md); se adottata, la sintassi [EARS](https://alistairmavin.com/ears/) si applica ai requisiti, non agli altri documenti. |
+| Glossario, diagrammi di processo o di stato | Quando termini ambigui, passaggi tra attori o transizioni sono difficili da capire dalla sola prosa. |
+| Design tecnico e contratto di interfaccia | Quando occorre spiegare come cooperano componenti o sistemi, oppure rendere esplicito un contratto consumato da più parti. |
+| ADR | Quando una scelta architetturale significativa ha alternative o conseguenze che vale la pena conservare. |
+| Piano tecnico e task | Quando dipendenze, sequenza di attuazione o responsabilità richiedono coordinamento; usa il tracker esistente se basta. |
+| Piano e casi di collaudo | Quando occorre dettagliare come verificare un esito o coordinare ambienti, partecipanti e accettazione. |
+| Piano di migrazione o rilascio, runbook | Quando il passaggio in esercizio comporta rischi da gestire, oppure chi opera il servizio ha bisogno di istruzioni di controllo e intervento. |
+
+Queste sono opzioni, non fasi obbligatorie. Ogni informazione ha una fonte autorevole: gli altri artefatti rimandano a quella, senza riscriverla.
+
 ## Uso on-demand di last30days
 
 La [#143](https://github.com/skunklabs-uk/codex-skills/issues/143) approva l’originale upstream per discovery e technology scouting, non per automazioni. Installa con `bash scripts/install-local.sh last30days` e riapri le sessioni: Python 3.12+ e accesso alle fonti vanno verificati, eseguendo il preflight upstream prima della ricerca. Usa la [configurazione dell’originale](https://github.com/mvanhorn/last30days-skill/blob/v5.1.0/CONFIGURATION.md), senza setup o hook impliciti. Per Codex e OMP verifica discovery, sorgente risolta al pin e un’invocazione rappresentativa in una nuova sessione; la sola installazione non attesta il funzionamento.
