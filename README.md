@@ -104,7 +104,7 @@ La verifica di questa migrazione copre metadati, riferimenti, pin e installazion
 
 ## Inventario corrente
 
-139 voci di catalogo: **88 originali globali diretti, 32 skill locali/derivate, 1 originale importato limitato a Baialupo, 18 skill del plugin nativo Data Analytics**. Le copie omonime nei progetti sono state ritirate; la presenza nel catalogo non equivale a installazione sulla macchina dell'utente.
+140 voci di catalogo: **88 originali globali diretti, 33 skill locali/derivate, 1 originale importato limitato a Baialupo, 18 skill del plugin nativo Data Analytics**. Le copie omonime nei progetti sono state ritirate; la presenza nel catalogo non equivale a installazione sulla macchina dell'utente.
 
 ### Globali
 
@@ -139,6 +139,7 @@ La verifica di questa migrazione copre metadati, riferimenti, pin e installazion
 | `diagnosing-bugs` | `mattpocock/skills` — diretto | Diagnosi Matt con loop riproducibile. |
 | `diagnosing-superpowers` | `obra/superpowers` — diretto | Diagnosi dei problemi nel processo Superpowers. |
 | `dispatching-parallel-agents` | `obra/superpowers` — diretto | Delega di indagini indipendenti quando utile. |
+| [`document-writing`](global/document-writing/SKILL.md) | `locale` | Scrittura e revisione editoriale: struttura, leggibilità e domande di comprensione, senza cambiare il significato né validare il contenuto specialistico. |
 | `documentation-and-adrs` | `addyosmani/agent-skills` — diretto | Documentazione e decisioni architetturali. |
 | `domain-modeling` | `mattpocock/skills` — diretto | Glossario e decisioni di dominio. |
 | `executing-plans` | `obra/superpowers` — diretto | Esecuzione di un piano senza subagenti. |
@@ -314,6 +315,7 @@ bash scripts/install-local.sh
 Per una selezione parziale indica tutti i nomi necessari: l'installer non risolve dipendenze transitive. Esempi:
 
 ```bash
+bash scripts/install-local.sh document-writing
 bash scripts/install-local.sh ui-depth-preview
 bash scripts/install-local.sh --replace grill-with-docs grilling domain-modeling
 ```
