@@ -5,7 +5,7 @@ description: "Usa quando un secret Homelab coinvolge SOPS, Age, eccezioni bootst
 
 # Secret Homelab
 
-Consulta `.sops.yaml`, le istruzioni e i runbook GitOps attivi, i manifest cifrati e `gitops/infra/reflector/`. Non leggere o esporre valori segreti per un semplice inventario.
+Consulta `.sops.yaml`, le istruzioni e i runbook GitOps attivi e i manifest cifrati. Non leggere o esporre valori segreti per un semplice inventario.
 
 I nuovi Secret Kubernetes in GitOps devono essere SOPS-encrypted. Gli oggetti bootstrap intenzionalmente esterni a GitOps, inclusi `argocd/sops-age` e credenziali repository Argo, non vanno importati per inerzia. Ricava dalle fonti attuali namespace sorgente, owner e consumer; i secret DB condivisi sono riflessi secondo il contratto del progetto.
 
