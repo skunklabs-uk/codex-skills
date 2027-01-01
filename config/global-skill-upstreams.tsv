@@ -3,7 +3,7 @@ api-and-interface-design	https://github.com/addyosmani/agent-skills.git	702dac3b
 ask-matt	https://github.com/mattpocock/skills.git	dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf	skills/engineering/ask-matt
 brainstorming	https://github.com/obra/superpowers.git	522986dabe61efd8bee711a6ffe30df679cf6195	skills/brainstorming
 browser-testing-with-devtools	https://github.com/addyosmani/agent-skills.git	702dac3bb2282d8c88c003acb15070e21331cd08	skills/browser-testing-with-devtools
-caveman	https://github.com/JuliusBrussee/caveman.git	c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97	skills/caveman
+caveman	https://github.com/JuliusBrussee/caveman.git	95227c7c981aa64e97c2398cb3d704e2612fe4b7	skills/caveman
 ci-cd-and-automation	https://github.com/addyosmani/agent-skills.git	702dac3bb2282d8c88c003acb15070e21331cd08	skills/ci-cd-and-automation
 chief-of-staff	https://github.com/mattpocock/skills.git	dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf	skills/in-progress/chief-of-staff
 claude-handoff	https://github.com/mattpocock/skills.git	dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf	skills/in-progress/claude-handoff
@@ -40,7 +40,7 @@ incremental-implementation	https://github.com/addyosmani/agent-skills.git	702dac
 interview-me	https://github.com/addyosmani/agent-skills.git	702dac3bb2282d8c88c003acb15070e21331cd08	skills/interview-me
 last30days	https://github.com/mvanhorn/last30days-skill.git	c947908e14d51f2c1b6232281ca857d97718cb2d	skills/last30days
 loop-me	https://github.com/mattpocock/skills.git	dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf	skills/in-progress/loop-me
-megacave	https://github.com/JuliusBrussee/caveman.git	c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97	skills/megacave
+megacave	https://github.com/JuliusBrussee/caveman.git	95227c7c981aa64e97c2398cb3d704e2612fe4b7	skills/megacave
 migrate-to-shoehorn	https://github.com/mattpocock/skills.git	dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf	skills/misc/migrate-to-shoehorn
 observability-and-instrumentation	https://github.com/addyosmani/agent-skills.git	702dac3bb2282d8c88c003acb15070e21331cd08	skills/observability-and-instrumentation
 osmani-test-driven-development	https://github.com/addyosmani/agent-skills.git	702dac3bb2282d8c88c003acb15070e21331cd08	skills/test-driven-development
@@ -72,7 +72,7 @@ to-questionnaire	https://github.com/mattpocock/skills.git	dc4eb4d7e5e8c7a6720fb1
 to-spec	https://github.com/mattpocock/skills.git	dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf	skills/engineering/to-spec
 to-tickets	https://github.com/mattpocock/skills.git	dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf	skills/engineering/to-tickets
 triage	https://github.com/mattpocock/skills.git	dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf	skills/engineering/triage
-ultracave	https://github.com/JuliusBrussee/caveman.git	c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97	skills/ultracave
+ultracave	https://github.com/JuliusBrussee/caveman.git	95227c7c981aa64e97c2398cb3d704e2612fe4b7	skills/ultracave
 unslop	https://github.com/theclaymethod/unslop.git	0f4a07f5ca8bb400b4d4450b00d67c6e4a30b85a	.
 using-agent-skills	https://github.com/addyosmani/agent-skills.git	702dac3bb2282d8c88c003acb15070e21331cd08	skills/using-agent-skills
 using-git-worktrees	https://github.com/obra/superpowers.git	522986dabe61efd8bee711a6ffe30df679cf6195	skills/using-git-worktrees
