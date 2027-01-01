@@ -175,7 +175,6 @@ La verifica di questa migrazione copre metadati, riferimenti, pin e installazion
 | `scaffold-exercises` | `mattpocock/skills` — diretto | Utility: struttura di esercizi e soluzioni. |
 | `security-and-hardening` | `addyosmani/agent-skills` — diretto | Sicurezza applicativa e integrazioni. |
 | `setup-matt-pocock-skills` | `mattpocock/skills` — diretto | Configurazione del contesto richiesto dai flussi Matt. |
-| `setup-pre-commit` | `mattpocock/skills` — diretto | Utility: configurazione Husky e lint-staged. |
 | `setup-ts-deep-modules` | `mattpocock/skills` — diretto | Beta: configurazione di moduli TypeScript con dependency-cruiser. |
 | `software-factory` | `mattpocock/skills` — diretto | Beta manuale: vocabolario per progettare task, runner e orchestrazione di una software factory. |
 | `source-driven-development` | `addyosmani/agent-skills` — diretto | Verifica delle API sulle fonti ufficiali. |
