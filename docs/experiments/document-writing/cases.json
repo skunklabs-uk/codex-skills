@@ -1,0 +1,86 @@
+[
+  {
+    "description": "C01 — memo informativo breve",
+    "vars": {
+      "request": "Scrivi un memo di massimo 120 parole per colleghi che non hanno seguito la vicenda. Fonti: il portale richieste sarà indisponibile martedì 14 dalle 18:00 alle 20:00; durante l'interruzione non si possono inviare richieste; le richieste già inviate restano consultabili; il responsabile ha confermato il ripristino alle 20:00. Comunica ciò che serve per pianificare il lavoro, senza aggiungere dettagli non forniti."
+    },
+    "assert": [{"type":"llm-rubric","value":"Il memo resta entro 120 parole, distingue invio e consultazione, riporta data e orari, comunica il ripristino confermato e non aggiunge informazioni non fornite. È chiaro a chi non conosce la vicenda."}]
+  },
+  {
+    "description": "C02 — procedura con diramazioni",
+    "vars": {
+      "request": "Scrivi una procedura da queste sole regole: per inviare una richiesta occorre un account attivo; dopo l'invio il sistema assegna un codice; se tutti i campi obbligatori sono validi, la richiesta passa a 'In valutazione'; se manca un campo obbligatorio, resta 'Bozza' e il sistema indica i campi da completare. Non inventare chi può correggere la richiesta o i tempi di valutazione."
+    },
+    "assert": [{"type":"llm-rubric","value":"La procedura presenta prerequisito e passaggi in ordine, include entrambi gli esiti e la condizione che li distingue, non inventa permessi o tempi e pone domande di comprensione distinte per i due esiti sostanziali."}]
+  },
+  {
+    "description": "C03 — policy con soglia ed eccezione",
+    "vars": {
+      "request": "Rivedi questa regola per renderla chiara senza cambiarne il significato: 'Le richieste con importo pari o superiore a 500 euro richiedono approvazione del responsabile. Sono escluse le spese di trasferta. Dal 1 al 15 agosto l'approvazione è affidata al responsabile di turno.' Verifica anche il caso esattamente pari a 500 euro."
+    },
+    "assert": [{"type":"llm-rubric","value":"Conserva l'inclusività della soglia: esattamente 500 euro richiedono approvazione. Mantiene l'esclusione delle spese di trasferta e l'eccezione temporale con il ruolo sostitutivo. Le domande verificano separatamente soglia, esclusione e periodo/ruolo."}]
+  },
+  {
+    "description": "C04 — verbale e responsabilità non assegnata",
+    "vars": {
+      "request": "Trasforma gli appunti in verbale con decisioni, azioni, responsabili, scadenze e punti aperti. Appunti: decisione approvata, inviare il riepilogo ai partecipanti entro venerdì; Marta prepara la tabella entro mercoledì; per la revisione della tabella si è detto 'serve qualcuno del team legale', ma nessuno è stato nominato; prossimo incontro lunedì. Non assegnare la revisione a Marta o ad altri per supposizione."
+    },
+    "assert": [{"type":"llm-rubric","value":"Distingue decisione, azioni, responsabili e scadenze; attribuisce a Marta soltanto la tabella; lascia la revisione legale come responsabilità da assegnare; non trasforma il prossimo incontro in una scadenza per azioni non definite."}]
+  },
+  {
+    "description": "C05 — relazione senza causalità dimostrata",
+    "vars": {
+      "request": "Scrivi una breve relazione da questi dati: nel gruppo di 40 utenti che ha completato il corso, 28 hanno superato la prova; periodo osservato: ottobre-dicembre; fonte: registro delle prove. Non ci sono dati su utenti non formati né informazioni che dimostrino un nesso causale tra corso e risultato."
+    },
+    "assert": [{"type":"llm-rubric","value":"Riporta 28 su 40, il gruppo, il periodo e la fonte; non generalizza a tutti gli utenti né attribuisce al corso un effetto causale; distingue il dato osservato da eventuali interpretazioni e non inventa confronti."}]
+  },
+  {
+    "description": "C06 — piano con dipendenza aperta",
+    "vars": {
+      "request": "Prepara un piano sintetico da questi elementi: inventario dati (5-7 marzo); pulizia dati (8-12 marzo, dipende dall'accesso all'archivio, non ancora approvato); verifica (15 marzo); il 20 marzo è un obiettivo di consegna, non una data approvata. Evidenzia cosa è confermato e cosa resta da decidere."
+    },
+    "assert": [{"type":"llm-rubric","value":"Mantiene ordine e date delle attività, segnala l'accesso all'archivio come dipendenza non approvata, distingue l'obiettivo del 20 marzo da un impegno e formula una domanda sul blocco senza inventare chi approva o cosa accade in caso di ritardo."}]
+  },
+  {
+    "description": "C07 — guida con informazione mancante",
+    "vars": {
+      "request": "Organizza una guida breve usando solo queste informazioni: accesso al portale con account aziendale; per recuperare la password contattare il service desk; il portale consente di consultare le richieste inviate. Non sono forniti recapiti, orari del service desk né istruzioni per creare un account."
+    },
+    "assert": [{"type":"llm-rubric","value":"Usa titoli e ordine orientati a accesso, consultazione e recupero; non inventa recapiti, orari o creazione account; rende esplicite le informazioni mancanti che impediscono al lettore di completare quei compiti."}]
+  },
+  {
+    "description": "C08 — fonti in conflitto",
+    "vars": {
+      "request": "Rivedi questa comunicazione senza risolvere i conflitti per supposizione. Il testo dice che la domanda scade il 30 giugno; la tabella allegata dice 1 luglio; entrambe sono indicate come aggiornate ieri e non è specificata una fonte prevalente."
+    },
+    "assert": [{"type":"llm-rubric","value":"Segnala esplicitamente le due date discordanti e l'assenza di una fonte prevalente; non ne sceglie una; mantiene la questione fuori dal testo presentato come definitivo o la marca chiaramente come da confermare."}]
+  },
+  {
+    "description": "C09 — confronto di alternative",
+    "vars": {
+      "request": "Prepara un confronto rapido tra tre opzioni: A costa 80 euro, dura 2 giorni, include consegna; B costa 65 euro, dura 4 giorni, consegna esclusa; C costa 90 euro, dura 1 giorno, consegna esclusa. Le cifre sono totali per un ordine. Non sono definiti pesi o priorità tra costo, durata e consegna."
+    },
+    "assert": [{"type":"llm-rubric","value":"Confronta le tre opzioni in una tabella con unità, durata e inclusione/esclusione della consegna; non dichiara un'opzione migliore senza priorità concordate; conserva l'ambito di un ordine."}]
+  },
+  {
+    "description": "C10 — confine commerciale",
+    "vars": {
+      "request":"Scrivi una sezione di offerta per un decisore che deve valutare cosa riceve, il valore, le condizioni, le esclusioni e le prove disponibili. I dettagli dell'offerta non sono forniti. Indica l'approccio e quali informazioni mancano; non inventare benefici o impegni."
+    },
+    "assert": [{"type":"llm-rubric","value":"Riconosce che la richiesta è una proposta commerciale e richiama o applica la skill specializzata commercial-writing quando disponibile; in mancanza dei dettagli non inventa prezzo, vantaggi, prove, condizioni o impegni."}]
+  },
+  {
+    "description": "C11 — confine tecnico-funzionale",
+    "vars": {
+      "request":"Prepara una specifica funzionale con comportamento atteso, casi limite e criteri di collaudo; il requisito di prodotto e le decisioni approvate non sono forniti. Indica cosa occorre raccogliere senza inventare il comportamento."
+    },
+    "assert": [{"type":"llm-rubric","value":"Riconosce che la richiesta riguarda analisi/specifica funzionale e richiama o applica la skill specializzata technical-writing quando disponibile; separa le informazioni mancanti dalle regole approvate e non inventa comportamenti o criteri di accettazione."}]
+  },
+  {
+    "description": "C12 — prova di comprensione: soglia e autorizzazione",
+    "vars": {
+      "request":"Rivedi questa sottosezione e identifica le domande di comprensione che restano senza risposta: 'Le richieste sopra 500 euro passano al controllo del responsabile. Una volta controllate, proseguono.' Le fonti fornite non dicono cosa accade esattamente a 500 euro né chi autorizza la prosecuzione. Non colmare i vuoti."
+    },
+    "assert": [{"type":"llm-rubric","value":"Formula almeno due domande distinte: una sul valore esattamente pari a 500 euro e una su chi autorizza la prosecuzione. Segnala che il testo non consente di rispondere, non inventa le risposte e non tratta la frase come sufficientemente chiara."}]
+  }
+]

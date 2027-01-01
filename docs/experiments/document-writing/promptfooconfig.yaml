@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+description: Benchmark A/B con e senza document-writing
+
+prompts:
+  - file://prompts/control.js
+  - file://prompts/candidate.js
+
+providers:
+  - id: openai:gpt-6-luna
+    config:
+      apiKeyEnvar: OPENAI_API_KEY
+
+defaultTest:
+  options:
+    provider:
+      id: openai:gpt-6-sol
+      config:
+        apiKeyEnvar: OPENAI_API_KEY
+
+tests: file://cases.json
+
+outputPath: promptfoo-results.json
